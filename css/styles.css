@@ -263,7 +263,7 @@ a.topbar-item:hover { opacity: 1; color: var(--gold-light); }
 
 /* Gallery */
 .gallery { background: var(--white); }
-.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .gallery-item {
   border: none; padding: 0; cursor: pointer; border-radius: var(--radius); overflow: hidden;
   box-shadow: var(--shadow); background: none; position: relative;
