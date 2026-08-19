@@ -342,9 +342,9 @@ a.topbar-item:hover { opacity: 1; color: var(--gold-light); }
 }
 
 @media (max-width: 560px) {
-  .topbar-inner { padding: 6px 18px; gap: 10px; }
+  .topbar-inner { padding: 6px 18px; gap: 6px 10px; }
   .topbar-group { gap: 14px; }
-  .topbar-text { display: none; }
+  .topbar-item { font-size: .74rem; }
   .header-inner { padding: 10px 18px; }
   .brand-text { font-size: 1.1rem; }
   .hero { padding: 60px 0 90px; }
