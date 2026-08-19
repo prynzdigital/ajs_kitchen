@@ -341,7 +341,13 @@ a.topbar-item:hover { opacity: 1; color: var(--gold-light); }
 .footer-col a, .footer-col p { display: block; margin-bottom: 12px; font-size: .88rem; color: rgba(248,241,228,.7); transition: color .2s ease; }
 .footer-col a:hover { color: var(--gold-light); }
 .footer-bottom { padding: 22px 0; }
-.footer-bottom-inner { text-align: center; font-size: .8rem; color: rgba(248,241,228,.5); }
+.footer-bottom-inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 6px 18px; text-align: center; font-size: .8rem; color: rgba(248,241,228,.5);
+}
+.footer-credit { display: inline-flex; gap: 4px; }
+.footer-credit a { color: var(--gold-light); font-weight: 600; }
+.footer-credit a:hover { text-decoration: underline; }
 
 /* ===================== Lightbox ===================== */
 .lightbox {
